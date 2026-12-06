@@ -4,7 +4,7 @@ source "https://rubygems.org"
 gem 'cgi',"~> 0.3" # Ruby official
 gem 'csv', "~> 3.3" # Ruby Official
 gem 'fileutils', "~> 1.4" # Ruby official
-gem 'openssl', ">= 3.2" # Ruby official
+# gem 'openssl', ">= 3.2" # Ruby official
 gem 'rake', "~> 13.2" # Ruby official
 gem 'zlib', "~> 3.1" # Ruby official
 gem 'nkf', "~> 0.2.0" # Ruby official
